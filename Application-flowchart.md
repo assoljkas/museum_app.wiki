@@ -1,1 +1,1 @@
-![](https://image.ibb.co/iFkW5a/App_flowchart_Page_1.jpg)
+[Open the app's flowchart at Lucidchart](https://www.lucidchart.com/documents/view/bbd46516-a936-446b-ae84-87b9659e32da)
