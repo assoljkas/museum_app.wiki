@@ -12,3 +12,10 @@ The user will start from the login screen. After that user will choose an option
 ![](http://www.clipular.com/c/6516981881896960.png?k=zpsLdNkN3MNfNnmrtifuqqS_lzQ)
 4. If user clicks on object - camera mode activates and user is able to scan barcode of object. Depending on is this required object or not, user gets notification, and returns to bingo game screen. Found objects is marked on the grid. After user collects all objects or time runs out, user gets final screen with results. There he is able to share results and show screen of mobile phone to museum workers to get prize. 
 ![](http://www.clipular.com/c/6703609552306176.png?k=HKJWzB8__HeAomP0Q4mh2I8e6ng)
+
+## Route planner assistant
+The route planning activity will be tested by giving users tasks to be performed on the same paper prototype as used in Bingo, with a structured sequence of tasks. In this scenario, users will log in, select the museum, inform their visitation preferences and follow a visitation sequence built specifically for them, where they'll be able to learn more about that specific attraction.
+
+This feature aims at helping museum visitors to make the most of their experience in a scenario where their time is limited. 
+
+1. Upon arrival at the museum, the user opens the app identifies him/herself either by logging in or registering. Logging in can also be done using external solutions such as Google or Facebook.
