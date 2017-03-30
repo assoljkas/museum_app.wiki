@@ -19,22 +19,29 @@ The route planning activity will be tested by giving users tasks to be performed
 This feature aims at helping museum visitors to make the most of their experience in a scenario where their time is limited. Below will go wireframes only for Rout planner mode:
 
 1. User is able to choose whether to have his visit planned for him, or just explore the museum on his own.
+
 ![](http://www.clipular.com/c/6396348061712384.png?k=Mhr3mrM2sAEVmaWfDdYbjg7a4TE)
 
 2.Once user chooses to create a personalized route, he/she will be asked to inform the topics covered by the museum that interest him/her the most
+
 ![](http://www.clipular.com/c/4953964362858496.png?k=pBIRUGggqWtJKBX7V-PvGQntzJ4)
 
 3.Then, he/she informs how much time there's available for the visit
+
 ![](http://www.clipular.com/c/6584661506785280.png?k=vK9-hmnJ5B_su5fsTqxOIGsT95U)
 
 4.With the two previous information available, the app is able to create a personalized visit for the user, which should take a couple of seconds to calculate;
+
 ![](http://www.clipular.com/c/4664926015848448.png?k=5ltnoziEI3PHG_HC797p5Q-iD4o)
 
 5.Once the personalization is done, the user starts the visit.
+
 ![](http://www.clipular.com/c/4661551715057664.png?k=P7oCl3MBxJYQzntc083KmqqFERw)
 
 6.A map is shown with the main museum attractions selected by the app, with instructions of how to get there. Ideally, the app will use WiFi technology available in indoor environments to pinpoint the user's location.
+
 ![](http://www.clipular.com/c/5227875969269760.png?k=jC9CEe6D0IHMbk8tBZea54p4sAE)
 
 7. Upon arriving at the attraction, the app shows a brief description and explanation of the attraction the user is seeing, which he can tap to read more about it
+
 ![](http://www.clipular.com/c/5395201385562112.png?k=Q-3T5TlOULgI69akJ_MAIuDcx74)
