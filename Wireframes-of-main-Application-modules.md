@@ -1,4 +1,5 @@
-The application will consist of two main activities - Play Bingo mode and Route planner assistant. For each of them, we created the paper prototype with wireframes and tested on users. Here you can find what wireframes were tested, and what screens is planned to implement in main user flow.
+The application will consist of two main activities - Play Bingo mode and Route planner assistant. For each of them, we created the paper prototype with wireframes and tested on users. Here you can find what wireframes were tested, and what screens is planned to implement in main user flow. As a paper prototype test result functionality decided to reduce to two modes as also remove game code feature. Below is provided information on screen wireframes what was tested by users.
+
 
 ## Bingo game module
 
