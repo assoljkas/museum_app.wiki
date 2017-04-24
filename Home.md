@@ -1,7 +1,6 @@
 # Application description
 
 ![](http://www.clipular.com/c/6567655155957760.png?k=jsz51NpQU03buJJexdcCtBZyCtQ)
-![](http://www.clipular.com/c/4738067807338496.png?k=ZXpDw-06Mp19aEC3xAHvhElVViU)
 
 Visits to museums are a mixed-feeling experience. They can be either boring, if the visitor is not that interested in the topic, or overwhelming, if there is interest but no idea where to start from. The Museum App is a virtual tool to improve visitors' experiences in museums and cultural venues. It works as an intelligent but non-intrusive museum guide, leveraging the information available on online encyclopaedias (such as Wikipedia) and geo-referencing platforms (like Google Maps). The app is intended to be available to any given number of museums who wish to offer the content in the platform.
 
