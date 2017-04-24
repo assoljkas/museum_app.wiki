@@ -5,3 +5,7 @@ Visits to museums are a mixed-feeling experience. They can be either boring, if 
 The app works by suggests visitation routes for each user according to their interests, their time available for the visit and the venue's archives. For each highlighted piece, the user can learn more about the artwork by tapping on the map or reading the QR code. Users can engage more with the app by participating into proposed games, quizzes and activities, playing with each other in group visits. Teachers can also plan and monitor group visits to museums. 
 
 After conducting user research and refining personas and scenarios, we were able to refine the app's features and workflow, although we believe that the core functionality and purpose hasn't changed much from the idea proposed in Assignment 1. We found out that the proposed workflow suits different use cases for the personas listed here, and we believe that a similar interface can fit different needs.
+
+---------
+
+In this app prototype, we will provide  only BINGO game functionality, where user will be able to search from the list and scan objects in museum.
